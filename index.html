@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое Портфолио</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+    
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Делает фото круглым */
+            border: 4px solid white;
+            object-fit: cover; /* Чтобы фото не растягивалось */
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .project-card {
+            border-left: 5px solid #3498db;
+            padding-left: 1rem;
+            margin: 1rem 0;
+        }
+
+        .work-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- ЗАМЕНИТЕ ССЫЛКУ НИЖЕ НА ВАШЕ ФОТО -->
+        <img src="data:image/jpeg;base64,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" alt="Мое фото" class="profile-img">
+        <h1>Струсевич Софья</h1>
+        <p>Начинающий программист</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>Обо мне</h2>
+            <p>Я пробую разные навыки.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Мои работы</h2>
+            <div class="project-card">
+                <h3>Мой лучший проект</h3>
+                <p>Разработка автоматического документирования кода.</p>
+                <a href="https://github.com/nechiefkeef/AutoDocGenerator.git" target="_blank" class="work-link">Открыть проект</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Софья</p>
+    </footer>
+
+</body>
+</html>
